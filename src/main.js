@@ -1,10 +1,11 @@
 import * as THREE from 'three';
-import { CITY_CONFIG } from './city_modules/CityConfig.js';
-import { createSkyAndAtmosphere } from './city_modules/SkyAndAtmosphere_2.js';
-import { createCitySystem } from './city_modules/City_2.js';
-import { createTreesSystem } from './city_modules/Trees_2.js';
-import { createVehiclesSystem } from './city_modules/Vehicles_2.js';
-import { createEnemiesSystem } from './city_modules/Enemies_2.js';
+import { CITY_CONFIG } from '../city_modules/CityConfig.js';
+import { createSkyAndAtmosphere } from '../city_modules/SkyAndAtmosphere_2.js';
+import { createCitySystem } from '../city_modules/City_2.js';
+import { createTreesSystem } from '../city_modules/Trees_2.js';
+import { createVehiclesSystem } from '../city_modules/Vehicles_2.js';
+import { createEnemiesSystem } from '../city_modules/Enemies_2.js';
+
 
 const container = document.getElementById('app');
 const scene = new THREE.Scene();
